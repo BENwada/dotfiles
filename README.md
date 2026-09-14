@@ -1,6 +1,6 @@
 # Dotfiles
 
-macOS の個人設定（nvim / wezterm / zed）。GitHub で複数マシンを同期。
+macOS の個人設定（nvim / wezterm / zed / herdr）。GitHub で複数マシンを同期。
 
 ## Setup
 
@@ -32,13 +32,16 @@ brew install --cask \
 ### 3. シンボリックリンク作成
 
 ```sh
-mkdir -p ~/.config/wezterm ~/.config/zed
+mkdir -p ~/.config/wezterm ~/.config/zed ~/.config/herdr
 
 ln -s ~/.dotfiles/nvim ~/.config/nvim
 ln -s ~/.dotfiles/wezterm/wezterm.lua ~/.config/wezterm/wezterm.lua
 ln -s ~/.dotfiles/wezterm/keybinds.lua ~/.config/wezterm/keybinds.lua
 ln -s ~/.dotfiles/zed/settings.json ~/.config/zed/settings.json
 ln -s ~/.dotfiles/zed/keymap.json ~/.config/zed/keymap.json
+ln -s ~/.dotfiles/herdr/config.toml ~/.config/herdr/config.toml
 ```
 
 既存の設定が邪魔をする場合は、リンク前に該当ファイル／ディレクトリを退避・削除する。
+
+herdr はディレクトリごとリンクしない。`~/.config/herdr/` にはソケット・ログ・`session.json` が同居しているため、`config.toml` だけをリンクする。
