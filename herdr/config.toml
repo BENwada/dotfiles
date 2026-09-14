@@ -3,3 +3,6 @@ onboarding = false
 [theme]
 name = "terminal"
 auto_switch = false
+
+[ui]
+status_indicators = "dots"
