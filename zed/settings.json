@@ -7,6 +7,8 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "buffer_line_height": "comfortable",
+  "buffer_font_weight": 300.0,
   "agent_servers": {
     "claude-acp": {
       "type": "registry"
@@ -62,7 +64,7 @@
   "theme": {
     "mode": "dark",
     "light": "Gruvbox Light",
-    "dark": "Kanagawa Wave",
+    "dark": "Kanagawa Dragon",
   },
 
   "experimental.theme_overrides": {
