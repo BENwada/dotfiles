@@ -6,3 +6,6 @@ auto_switch = false
 
 [ui]
 status_indicators = "dots"
+
+[experimental]
+kitty_graphics = true
