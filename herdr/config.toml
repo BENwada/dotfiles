@@ -5,7 +5,15 @@ name = "terminal"
 auto_switch = false
 
 [ui]
-status_indicators = "dots"
+agent_panel_sort = "priority"
+status_indicators = "symbols"
+
+[ui.toast]
+delivery = "terminal"
+delay_seconds = 1
+
+[ui.sound]
+enabled = false
 
 [experimental]
 kitty_graphics = true
