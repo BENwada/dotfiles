@@ -45,3 +45,13 @@ ln -s ~/.dotfiles/herdr/config.toml ~/.config/herdr/config.toml
 既存の設定が邪魔をする場合は、リンク前に該当ファイル／ディレクトリを退避・削除する。
 
 herdr はディレクトリごとリンクしない。`~/.config/herdr/` にはソケット・ログ・`session.json` が同居しているため、`config.toml` だけをリンクする。
+
+### 4. Codex の下段表示
+
+各 Mac で初回のみ、Python 3.11 以上で次を実行して Codex CLI を再起動する。
+
+```sh
+python3 ~/.dotfiles/codex/setup.py
+```
+
+5時間枠の残量、リセットまでの時間、週間残量を表示する。表示スクリプトは dotfiles から直接読み込む。各端末の ~/.codex/config.toml と認証情報は同期しない。標準表示に戻すには /statusline で Default status line を選ぶ。
